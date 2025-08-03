@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  app:
+    build: 
+      context: .
+    container_name: simple_task_api
+    ports:
+      - "8000:80"
+    environment:
+      - DB_PATH=/var/www/html/data/database.sqlite
